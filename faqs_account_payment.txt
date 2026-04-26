@@ -1,0 +1,20 @@
+Q: How do I create an account?
+A: Click the 'Sign Up' button on the homepage and fill in your details including name, email, and password. Once you verify your email, your account will be activated.
+
+Q: Can I sign up using social media accounts?
+A: Yes, you can register quickly using Google or Facebook login. You can later link these to your email account in settings.
+
+Q: How can I reset my password?
+A: On the login page, click 'Forgot Password' and follow the instructions sent to your registered email address. For extra security, the link expires in 15 minutes.
+
+Q: What should I do if I don’t receive the password reset email?
+A: Check your spam/junk folder, ensure your email is correct, and request again. If the issue persists, contact support@example.com.
+
+Q: What payment methods do you accept?
+A: We accept all major credit/debit cards, PayPal, Apple Pay, Google Pay, and bank transfers.
+
+Q: Can I use multiple payment methods for one order?
+A: Currently, you can only use one payment method per order. Gift cards can be combined with credit/debit cards.
+
+Q: Are my payment details secure?
+A: Yes, all payments are processed through secure, encrypted channels (PCI-DSS compliant). We never store full card details.

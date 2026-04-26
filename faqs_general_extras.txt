@@ -1,0 +1,35 @@
+Q: Do you have a loyalty program?
+A: Yes, our loyalty program offers points for every purchase, which can be redeemed for discounts. Points are valid for one year.
+
+Q: How can I earn bonus points?
+A: Extra points can be earned during promotions, or by referring a friend who makes a purchase.
+
+Q: How can I contact customer support?
+A: Email us at support@example.com or call 123-456-7890 between 9 AM and 6 PM (Mon–Sat). Live chat is also available on our website.
+
+Q: Do you provide installation services?
+A: For certain products, we offer free or paid installation services. Check the product page for details.
+
+Q: Can I request custom installation times?
+A: Yes, you can coordinate with our installation partners to book a convenient time slot.
+
+Q: What if an item is out of stock?
+A: You can click 'Notify Me' on the product page to get an alert when it’s back in stock.
+
+Q: Do you accept backorders?
+A: Yes, selected products allow backorders. Estimated delivery dates are provided at checkout.
+
+Q: Can I order items as a gift for someone else?
+A: Yes, you can add a gift message and have the order shipped directly to the recipient. Gift wrapping is available at an additional cost.
+
+Q: Do you offer bulk discounts?
+A: Yes, we offer discounts for large orders. Contact sales@example.com for a quote.
+
+Q: Are bulk orders eligible for free shipping?
+A: Bulk orders above $500 qualify for free standard shipping.
+
+Q: How do I subscribe to your newsletter?
+A: Scroll to the bottom of our homepage and enter your email in the 'Subscribe' box to receive updates and offers.
+
+Q: Can I unsubscribe from the newsletter anytime?
+A: Yes, click 'Unsubscribe' at the bottom of any email.

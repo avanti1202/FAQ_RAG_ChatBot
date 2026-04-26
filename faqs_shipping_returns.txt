@@ -1,0 +1,50 @@
+Q: How do I change my shipping address?
+A: Log in to your account, go to 'Account Settings', and update your shipping address under 'Saved Addresses'. If the order is already shipped, address changes are not possible.
+
+Q: Can I have multiple shipping addresses saved?
+A: Yes, you can save multiple addresses and select one at checkout.
+
+Q: How long does delivery take?
+A: Standard delivery takes 3–5 business days, while express delivery takes 1–2 business days. Rural areas may require additional time.
+
+Q: Can I choose same-day delivery?
+A: Same-day delivery is available in select cities for an additional fee. Availability will be shown at checkout.
+
+Q: Do you offer international shipping?
+A: Yes, we ship to over 50 countries worldwide. Shipping costs vary based on location. Customs fees may also apply.
+
+Q: How much does international shipping cost?
+A: International shipping rates are calculated at checkout based on weight and destination country.
+
+Q: How can I track my order?
+A: Log in to your account, go to 'My Orders', and click 'Track Order' for the latest status. You will also receive an email with tracking details.
+
+Q: Why does my tracking link say “label created” but no updates?
+A: This means the courier has received the shipment info but has not yet scanned the package. Allow 24–48 hours for updates.
+
+Q: Can I cancel my order after placing it?
+A: Orders can be canceled within 2 hours of placing them by contacting our customer support. After this window, cancellation may not be possible.
+
+Q: Can I modify my order instead of canceling?
+A: Modifications (like size or color change) are possible within the same 2-hour window.
+
+Q: What should I do if I receive a damaged item?
+A: Contact our customer support within 48 hours of delivery with photos of the damaged product. We will arrange a replacement or refund.
+
+Q: What happens if only part of my order is damaged?
+A: You can return/exchange just the damaged items. The rest of your order remains valid.
+
+Q: What is your return policy?
+A: You can return items within 30 days for a full refund if they are unused and in their original packaging. Personalized or perishable items are non-refundable.
+
+Q: Do you provide return labels?
+A: Yes, prepaid return labels are provided for damaged or incorrect items. For other returns, shipping costs may apply.
+
+Q: What happens if I miss my delivery?
+A: The courier will attempt redelivery twice before returning the package to us. You can also reschedule via the courier’s portal.
+
+Q: What if the courier says “delivered” but I didn’t receive my package?
+A: Check with neighbors or building security first. If still missing, contact support within 72 hours for investigation.
+
+Q: Can I schedule delivery for a specific date?
+A: Yes, choose the 'Scheduled Delivery' option at checkout to select your preferred date. Some products may not be eligible.
